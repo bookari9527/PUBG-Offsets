@@ -1,0 +1,198 @@
+# PUBG Offsets - Example
+# Generated: 2026-04-11 02:00:00
+# Process: TslGame.exe
+# Module Base: 0x7ff600000000
+# 
+# 注意：这些是示例偏移值，需要运行扫描器生成实际偏移
+# 游戏更新后偏移会变化，请重新扫描
+
+# 核心偏移
+GNames = 0x8B7E6E0
+UWorld = 0x8C1E8C8
+GNamesPtr = 0x0
+ChunkSize = 0x4000
+
+# 解密相关
+XenuineDecrypt = 0x7A2B3C0
+DecryptNameIndexRor = 0x10
+DecryptNameIndexXorKey1 = 0x5A5A5A5A
+DecryptNameIndexXorKey2 = 0xA5A5A5A5
+DecryptNameIndexRval = 0x8
+DecryptNameIndexSval = 0x4
+
+# 生命值相关
+Health1 = 0x1000
+Health2 = 0x1004
+Health3 = 0x1008
+Health4 = 0x100C
+Health5 = 0x1010
+Health6 = 0x1014
+HeaFlag = 0x1018
+GroggyHealth = 0x101C
+
+# 生命值解密密钥
+Health_keys0 = 0x2000
+Health_keys1 = 0x2004
+Health_keys2 = 0x2008
+Health_keys3 = 0x200C
+Health_keys4 = 0x2010
+Health_keys5 = 0x2014
+Health_keys6 = 0x2018
+Health_keys7 = 0x201C
+Health_keys8 = 0x2020
+Health_keys9 = 0x2024
+Health_keys10 = 0x2028
+Health_keys11 = 0x202C
+Health_keys12 = 0x2030
+Health_keys13 = 0x2034
+Health_keys14 = 0x2038
+Health_keys15 = 0x203C
+
+# 物理引擎
+Physx_SDK = 0x8B5C3A0
+bAlwaysCreatePhysicsState = 0x5E8
+
+# 车辆相关
+VehicleFuel = 0x9D8
+VehicleFuelMax = 0x9DC
+VehicleHealth = 0x9E0
+VehicleHealthMax = 0x9E4
+VehicleCommonComponent = 0x1A0
+FloatingComponent = 0x1A8
+VehicleRiderComponent = 0x1B0
+VehicleMovement = 0x1B8
+Wheels = 0x1C0
+WheelLocation = 0x1C8
+DampingRate = 0x1D0
+ShapeRadius = 0x1D4
+SeatIndex = 0x1D8
+LastVehiclePawn = 0x1E0
+
+# 背包相关
+InventoryFacade = 0x7A0
+Inventory = 0x7A8
+InventoryItems = 0x7B0
+InventoryItemCount = 0x7B8
+InventoryItemTagItemCount = 0x7BC
+
+# 物品相关
+ItemID = 0x28
+ItemTable = 0x30
+ItemPackageItems = 0x38
+DroppedItemGroup = 0x40
+DroppedItem = 0x48
+DroppedItemGroupUItem = 0x50
+
+# 武器相关
+WeaponProcessor = 0x8A0
+CurrentAmmoData = 0x8A8
+CurrentWeaponIndex = 0x8B0
+EquippedWeapons = 0x8B8
+WeaponTrajectoryData = 0x8C0
+TrajectoryGravityZ = 0x8C8
+TrajectoryConfig = 0x8D0
+BallisticCurve = 0x8D8
+FloatCurves = 0x8E0
+Keys = 0x8E8
+WeaponConfig_WeaponClass = 0x8F0
+Mesh3P = 0x8F8
+FiringAttachPoint = 0x900
+AttachedStaticComponentMap = 0x908
+AttachedItems = 0x910
+WeaponAttachmentData = 0x918
+ScopingAttachPoint = 0x920
+ElapsedCookingTime = 0x928
+TimeTillExplosion = 0x930
+ExplodeState = 0x934
+
+# 玩家相关
+ObjID = 0x18
+GameInstance = 0x1B8
+LocalPlayer = 0x38
+PlayerController = 0x30
+PlayerInput = 0x2F8
+InputYawScale = 0x300
+bShowMouseCursor = 0x308
+AcknowledgedPawn = 0x310
+MyHUD = 0x318
+InputAxisProperties = 0x320
+PlayerCameraManager = 0x328
+ViewTarget = 0x330
+CameraCacheFOV = 0x338
+CameraCacheRotation = 0x340
+CameraCacheLocation = 0x34C
+PlayerState = 0x358
+CharacterState = 0x360
+AnimScriptInstance = 0x368
+PreEvalPawnState = 0x370
+StaticMesh = 0x378
+Eyes = 0x380
+AimOffsets = 0x388
+PlayerStatistics = 0x390
+DamageDealtOnEnemy = 0x398
+PartnerLevel = 0x3A0
+TeamNumber = 0x3A8
+PlayerName = 0x3B0
+PlayerStatusType = 0x3B8
+SquadMemberIndex = 0x3BC
+AccountId = 0x3C0
+SurvivalTier = 0x3C8
+SurvivalLevel = 0x3CC
+CharacterClanInfo = 0x3D0
+CharacterName = 0x3D8
+LastTeamNum = 0x3E0
+SpectatedCount = 0x3E4
+
+# 世界相关
+Actors = 0x98
+NumAliveTeams = 0xA0
+ComponentToWorld = 0x1A0
+ComponentLocation = 0x1D0
+TimeSeconds = 0x1D8
+CurrentLevel = 0x1E0
+Mesh = 0x1E8
+CharacterMovement = 0x1F0
+LastUpdateVelocity = 0x1F8
+RootComponent = 0x200
+ReplicatedMovement = 0x60
+
+# 游戏状态
+GameState = 0x148
+SafetyZoneRadius = 0x150
+SafetyZonePosition = 0x154
+BlueZoneRadius = 0x160
+BlueZonePosition = 0x164
+PlayerArray = 0x170
+
+# 鼠标相关
+MouseX = 0x2F0
+MouseY = 0x2F4
+
+# 地图相关
+WorldToMap = 0x180
+MapGrid_Map = 0x188
+TrainingMapGrid = 0x190
+LayoutData = 0x198
+Visibility = 0x1A0
+Slot = 0x1A8
+Offsets = 0x1B0
+Alignment = 0x1B8
+BlockInputWidgetList = 0x1C0
+SelectMinimapSizeIndex = 0x1C4
+WidgetStateMap = 0x1C8
+
+# 动画相关
+ControlRotation_CP = 0x500
+RecoilADSRotation_CP = 0x50C
+LeanLeftAlpha_CP = 0x518
+LeanRightAlpha_CP = 0x51C
+bIsScoping_CP = 0x520
+bIsReloading_CP = 0x521
+StaticSockets = 0x528
+StaticSocketName = 0x530
+StaticRelativeLocation = 0x538
+StaticRelativeRotation = 0x544
+StaticRelativeScale = 0x550
+
+# 反作弊
+AntiCheatCharacterSyncManager = 0x600

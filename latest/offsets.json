@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-04-11 02:00:00",
+  "process": "TslGame.exe",
+  "moduleBase": "0x7ff600000000",
+  "note": "这些是示例偏移值，需要运行扫描器生成实际偏移",
+  "offsets": {
+    "GNames": "0x8B7E6E0",
+    "UWorld": "0x8C1E8C8",
+    "Health4": "0x100C",
+    "Physx_SDK": "0x8B5C3A0",
+    "VehicleFuel": "0x9D8",
+    "PlayerController": "0x30",
+    "Actors": "0x98"
+  }
+}
